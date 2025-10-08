@@ -1,0 +1,107 @@
+/* Order Container */
+.order-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.order-container h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* Order */
+.order {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    background-color: #f9f9f9;
+    overflow: hidden;
+}
+
+.order-header {
+    display: flex;
+    justify-content: space-between;
+    background-color: #ffa229;
+    color: #fff;
+    padding: 10px 15px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.order-items {
+    display: flex;
+    flex-wrap: wrap; /* Đảm bảo các sản phẩm không bị tràn */
+    gap: 20px; /* Khoảng cách giữa các sản phẩm */
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    width: calc(50% - 20px); /* Chiều rộng mỗi sản phẩm là 50% */
+    box-sizing: border-box;
+}
+
+.item img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.item-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.item-name {
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+
+/* Order Footer */
+.order-footer {
+    padding: 15px;
+    background-color: #f1f1f1;
+    text-align: right;
+    font-size: 16px;
+    font-weight: bold;
+    border-top: 1px solid #ddd;
+
+    /* p{
+    text-align: center;
+    } */
+}
+
+/* Empty Order Message */
+.order-container p {
+    font-size: 16px;
+    color: #555;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .order-header,
+    .order-footer {
+        font-size: 14px;
+    }
+
+    .item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .item img {
+        margin-bottom: 10px;
+        width: 100%;
+        max-width: 200px;
+    }
+}
